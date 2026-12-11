@@ -31,6 +31,12 @@ The analysis focuses on three key areas:
 - Charts and Visualisation
 - Basic Statistical Analysis
 
+## Data Preparation
+- Standardized inconsistent categorical values, including gender, blood groups, medical conditions, and admission types.
+- Created additional analytical columns, including age categories, admission weekdays, and length of hospital stay.
+- Cleaned billing amount entries to ensure numerical consistency.
+- Prepared the dataset for further analysis using Excel.
+
 ## Project Workbook
 
 The Excel workbook includes:
